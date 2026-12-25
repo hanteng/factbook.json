@@ -1,0 +1,51 @@
+name: Sync Country Codes & Harmonize
+
+on:
+  schedule:
+    # Runs at 02:00 UTC on the 2nd of every month (after datasets/country-codes updates on the 1st)
+    - cron: '0 2 2 * *'
+  workflow_dispatch: # Allows manual runs from the GitHub Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-codes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install pandas
+
+      - name: Fetch latest datasets/country-codes CSV
+        run: |
+          mkdir -p data/external
+          curl -fsSL "https://raw.githubusercontent.com/datasets/country-codes/refs/heads/main/data/country-codes.csv" \
+            -o data/external/country-codes.csv
+
+      - name: Run deterministic GEC-to-ISO harmonization
+        run: python scripts/00_harmonize_codes.py
+
+      - name: Create Pull Request if data changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore(data): sync monthly country-codes & re-harmonize"
+          title: "Monthly Country Codes & ISO Harmonization Update"
+          body: |
+            Automated monthly sync from `datasets/country-codes`.
+            - Updated `data/external/country-codes.csv`
+            - Regenerated `data/harmonized/*.json`
+            
+            **Next Step:** Review diff and merge to `main` before running Gemini enrichment or human CSV sync.
+          branch: bot/monthly-country-codes-sync
+          delete-branch: true

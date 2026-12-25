@@ -1,0 +1,263 @@
+﻿gec_code,gec_lower,factbook_region,rel_path,factbook_name,match_status,ISO3166-1-Alpha-2,ISO3166-1-Alpha-3,ISO3166-1-numeric,M49,official_name_en,CLDR display name,Region Name,Sub-region Name,Intermediate Region Name,is_independent,wikidata_id
+AG,ag,africa,africa/ag.json,Algeria,matched,DZ,DZA,12,12,Algeria,Algeria,Africa,Northern Africa,,Yes,https://www.wikidata.org/wiki/Q262
+AO,ao,africa,africa/ao.json,Angola,matched,AO,AGO,24,24,Angola,Angola,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q916
+BC,bc,africa,africa/bc.json,Botswana,matched,BW,BWA,72,72,Botswana,Botswana,Africa,Sub-Saharan Africa,Southern Africa,Yes,https://www.wikidata.org/wiki/Q963
+BN,bn,africa,africa/bn.json,Benin,matched,BJ,BEN,204,204,Benin,Benin,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q962
+BY,by,africa,africa/by.json,Burundi,matched,BI,BDI,108,108,Burundi,Burundi,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q967
+CD,cd,africa,africa/cd.json,Chad,matched,TD,TCD,148,148,Chad,Chad,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q657
+CF,cf,africa,africa/cf.json,Congo (Brazzaville),matched,CG,COG,178,178,Congo,Congo - Brazzaville,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q971
+CG,cg,africa,africa/cg.json,DRC,matched,CD,COD,180,180,Democratic Republic of the Congo,Congo - Kinshasa,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q974
+CM,cm,africa,africa/cm.json,Cameroon,matched,CM,CMR,120,120,Cameroon,Cameroon,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q1009
+CN,cn,africa,africa/cn.json,Comoros,matched,KM,COM,174,174,Comoros,Comoros,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q970
+CT,ct,africa,africa/ct.json,none,matched,CF,CAF,140,140,Central African Republic,Central African Republic,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q929
+CV,cv,africa,africa/cv.json,Cabo Verde,matched,CV,CPV,132,132,Cabo Verde,Cape Verde,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1011
+DJ,dj,africa,africa/dj.json,Djibouti,matched,DJ,DJI,262,262,Djibouti,Djibouti,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q977
+EG,eg,africa,africa/eg.json,Egypt,matched,EG,EGY,818,818,Egypt,Egypt,Africa,Northern Africa,,Yes,https://www.wikidata.org/wiki/Q79
+EK,ek,africa,africa/ek.json,Equatorial Guinea,matched,GQ,GNQ,226,226,Equatorial Guinea,Equatorial Guinea,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q983
+ER,er,africa,africa/er.json,Eritrea,matched,ER,ERI,232,232,Eritrea,Eritrea,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q986
+ET,et,africa,africa/et.json,Ethiopia,matched,ET,ETH,231,231,Ethiopia,Ethiopia,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q115
+GA,ga,africa,africa/ga.json,The Gambia,matched,GM,GMB,270,270,Gambia,Gambia,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1005
+GB,gb,africa,africa/gb.json,Gabon,matched,GA,GAB,266,266,Gabon,Gabon,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q1000
+GH,gh,africa,africa/gh.json,Ghana,matched,GH,GHA,288,288,Ghana,Ghana,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q117
+GV,gv,africa,africa/gv.json,Guinea,matched,GN,GIN,324,324,Guinea,Guinea,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1006
+IV,iv,africa,africa/iv.json,C&ocirc;te d'Ivoire,matched,CI,CIV,384,384,Ivory Coast,Côte d’Ivoire,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1008
+KE,ke,africa,africa/ke.json,Kenya,matched,KE,KEN,404,404,Kenya,Kenya,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q114
+LI,li,africa,africa/li.json,Liberia,matched,LR,LBR,430,430,Liberia,Liberia,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1014
+LT,lt,africa,africa/lt.json,Lesotho,matched,LS,LSO,426,426,Lesotho,Lesotho,Africa,Sub-Saharan Africa,Southern Africa,Yes,https://www.wikidata.org/wiki/Q1013
+LY,ly,africa,africa/ly.json,Libya,matched,LY,LBY,434,434,Libya,Libya,Africa,Northern Africa,,Yes,https://www.wikidata.org/wiki/Q1016
+MA,ma,africa,africa/ma.json,Madagascar,matched,MG,MDG,450,450,Madagascar,Madagascar,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q1019
+MI,mi,africa,africa/mi.json,Malawi,matched,MW,MWI,454,454,Malawi,Malawi,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q1020
+ML,ml,africa,africa/ml.json,Mali,matched,ML,MLI,466,466,Mali,Mali,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q912
+MO,mo,africa,africa/mo.json,Morocco,matched,MA,MAR,504,504,Morocco,Morocco,Africa,Northern Africa,,Yes,https://www.wikidata.org/wiki/Q1028
+MP,mp,africa,africa/mp.json,Mauritius,matched,MU,MUS,480,480,Mauritius,Mauritius,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q1027
+MR,mr,africa,africa/mr.json,Mauritania,matched,MR,MRT,478,478,Mauritania,Mauritania,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1025
+MZ,mz,africa,africa/mz.json,Mozambique,matched,MZ,MOZ,508,508,Mozambique,Mozambique,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q1029
+NG,ng,africa,africa/ng.json,Niger,matched,NE,NER,562,562,Niger,Niger,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1032
+NI,ni,africa,africa/ni.json,Nigeria,matched,NG,NGA,566,566,Nigeria,Nigeria,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1033
+OD,od,africa,africa/od.json,South Sudan,matched,SS,SSD,728,728,South Sudan,South Sudan,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q958
+PU,pu,africa,africa/pu.json,Guinea-Bissau,matched,GW,GNB,624,624,Guinea-Bissau,Guinea-Bissau,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1007
+RW,rw,africa,africa/rw.json,Rwanda,matched,RW,RWA,646,646,Rwanda,Rwanda,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q1037
+SE,se,africa,africa/se.json,Seychelles,matched,SC,SYC,690,690,Seychelles,Seychelles,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q1042
+SF,sf,africa,africa/sf.json,South Africa,matched,ZA,ZAF,710,710,South Africa,South Africa,Africa,Sub-Saharan Africa,Southern Africa,Yes,https://www.wikidata.org/wiki/Q258
+SG,sg,africa,africa/sg.json,Senegal,matched,SN,SEN,686,686,Senegal,Senegal,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1041
+SH,sh,africa,africa/sh.json,none,matched,SH,SHN,654,654,Saint Helena,St. Helena,Africa,Sub-Saharan Africa,Western Africa,Territory of GB,https://www.wikidata.org/wiki/Q192184
+SL,sl,africa,africa/sl.json,Sierra Leone,matched,SL,SLE,694,694,Sierra Leone,Sierra Leone,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q1044
+SO,so,africa,africa/so.json,Somalia,matched,SO,SOM,706,706,Somalia,Somalia,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q1045
+SU,su,africa,africa/su.json,Sudan,matched,SD,SDN,729,729,Sudan,Sudan,Africa,Northern Africa,,Yes,https://www.wikidata.org/wiki/Q1049
+TO,to,africa,africa/to.json,Togo,matched,TG,TGO,768,768,Togo,Togo,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q945
+TP,tp,africa,africa/tp.json,Sao Tome and Principe,matched,ST,STP,678,678,Sao Tome and Principe,São Tomé & Príncipe,Africa,Sub-Saharan Africa,Middle Africa,Yes,https://www.wikidata.org/wiki/Q1039
+TS,ts,africa,africa/ts.json,Tunisia,matched,TN,TUN,788,788,Tunisia,Tunisia,Africa,Northern Africa,,Yes,https://www.wikidata.org/wiki/Q948
+TZ,tz,africa,africa/tz.json,Tanzania,matched,TZ,TZA,834,834,United Republic of Tanzania,Tanzania,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q924
+UG,ug,africa,africa/ug.json,Uganda,matched,UG,UGA,800,800,Uganda,Uganda,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q1036
+UV,uv,africa,africa/uv.json,Burkina Faso,matched,BF,BFA,854,854,Burkina Faso,Burkina Faso,Africa,Sub-Saharan Africa,Western Africa,Yes,https://www.wikidata.org/wiki/Q965
+WA,wa,africa,africa/wa.json,Namibia,matched,NA,NAM,516,516,Namibia,Namibia,Africa,Sub-Saharan Africa,Southern Africa,Yes,
+WI,wi,africa,africa/wi.json,Western Sahara,matched,EH,ESH,732,732,Western Sahara,Western Sahara,Africa,Northern Africa,,In contention,https://www.wikidata.org/wiki/Q40362
+WZ,wz,africa,africa/wz.json,Eswatini,matched,SZ,SWZ,748,748,Eswatini,Eswatini,Africa,Sub-Saharan Africa,Southern Africa,Yes,https://www.wikidata.org/wiki/Q1050
+ZA,za,africa,africa/za.json,Zambia,matched,ZM,ZMB,894,894,Zambia,Zambia,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q953
+ZI,zi,africa,africa/zi.json,Zimbabwe,matched,ZW,ZWE,716,716,Zimbabwe,Zimbabwe,Africa,Sub-Saharan Africa,Eastern Africa,Yes,https://www.wikidata.org/wiki/Q954
+AY,ay,antarctica,antarctica/ay.json,Antarctica,matched,AQ,ATA,10,10,Antarctica,Antarctica,,,,International,https://www.wikidata.org/wiki/Q51
+BV,bv,antarctica,antarctica/bv.json,Bouvet Island,matched,BV,BVT,74,74,Bouvet Island,Bouvet Island,Americas,Latin America and the Caribbean,South America,Territory of NO,https://www.wikidata.org/wiki/Q23408
+FS,fs,antarctica,antarctica/fs.json,French Southern and Antarctic Lands,matched,TF,ATF,260,260,French Southern Territories,French Southern Territories,Africa,Sub-Saharan Africa,Eastern Africa,Territory of FR,https://www.wikidata.org/wiki/Q129003
+HM,hm,antarctica,antarctica/hm.json,Heard Island and McDonald Islands,matched,HM,HMD,334,334,Heard Island and McDonald Islands,Heard & McDonald Islands,Oceania,Australia and New Zealand,,Territory of AU,https://www.wikidata.org/wiki/Q131198
+AQ,aq,australia-oceania,australia-oceania/aq.json,American Samoa,matched,AS,ASM,16,16,American Samoa,American Samoa,Oceania,Polynesia,,Territory of US,https://www.wikidata.org/wiki/Q16641
+AS,as,australia-oceania,australia-oceania/as.json,Australia,matched,AU,AUS,36,36,Australia,Australia,Oceania,Australia and New Zealand,,Yes,https://www.wikidata.org/wiki/Q408
+AT,at,australia-oceania,australia-oceania/at.json,Ashmore and Cartier Islands,unmatched,,,,,,,,,,,
+BP,bp,australia-oceania,australia-oceania/bp.json,Solomon Islands,matched,SB,SLB,90,90,Solomon Islands,Solomon Islands,Oceania,Melanesia,,Yes,https://www.wikidata.org/wiki/Q685
+CK,ck,australia-oceania,australia-oceania/ck.json,Cocos (Keeling) Islands,matched,CC,CCK,166,166,Cocos (Keeling) Islands,Cocos Islands,Oceania,Australia and New Zealand,,Territory of AU,https://www.wikidata.org/wiki/Q36004
+CQ,cq,australia-oceania,australia-oceania/cq.json,Northern Mariana Islands,matched,MP,MNP,580,580,Northern Mariana Islands,Northern Mariana Islands,Oceania,Micronesia,,Commonwealth of US,https://www.wikidata.org/wiki/Q16644
+CR,cr,australia-oceania,australia-oceania/cr.json,Coral Sea Islands,unmatched,,,,,,,,,,,
+CW,cw,australia-oceania,australia-oceania/cw.json,Cook Islands,matched,CK,COK,184,184,Cook Islands,Cook Islands,Oceania,Polynesia,,Associated with NZ,https://www.wikidata.org/wiki/Q26988
+FJ,fj,australia-oceania,australia-oceania/fj.json,Fiji,matched,FJ,FJI,242,242,Fiji,Fiji,Oceania,Melanesia,,Yes,https://www.wikidata.org/wiki/Q712
+FM,fm,australia-oceania,australia-oceania/fm.json,none,matched,FM,FSM,583,583,Micronesia (Federated States of),Micronesia,Oceania,Micronesia,,Yes,https://www.wikidata.org/wiki/Q702
+FP,fp,australia-oceania,australia-oceania/fp.json,French Polynesia,matched,PF,PYF,258,258,French Polynesia,French Polynesia,Oceania,Polynesia,,Territory of FR,https://www.wikidata.org/wiki/Q30971
+GQ,gq,australia-oceania,australia-oceania/gq.json,Guam,matched,GU,GUM,316,316,Guam,Guam,Oceania,Micronesia,,Territory of US,https://www.wikidata.org/wiki/Q16635
+KR,kr,australia-oceania,australia-oceania/kr.json,Kiribati,matched,KI,KIR,296,296,Kiribati,Kiribati,Oceania,Micronesia,,Yes,https://www.wikidata.org/wiki/Q710
+KT,kt,australia-oceania,australia-oceania/kt.json,Christmas Island,matched,CX,CXR,162,162,Christmas Island,Christmas Island,Oceania,Australia and New Zealand,,Territory of AU,https://www.wikidata.org/wiki/Q31063
+NC,nc,australia-oceania,australia-oceania/nc.json,New Caledonia,matched,NC,NCL,540,540,New Caledonia,New Caledonia,Oceania,Melanesia,,Territory of FR,https://www.wikidata.org/wiki/Q33788
+NE,ne,australia-oceania,australia-oceania/ne.json,Niue,matched,NU,NIU,570,570,Niue,Niue,Oceania,Polynesia,,Associated with NZ,https://www.wikidata.org/wiki/Q34020
+NF,nf,australia-oceania,australia-oceania/nf.json,Norfolk Island,matched,NF,NFK,574,574,Norfolk Island,Norfolk Island,Oceania,Australia and New Zealand,,Territory of AU,https://www.wikidata.org/wiki/Q31057
+NH,nh,australia-oceania,australia-oceania/nh.json,Vanuatu,matched,VU,VUT,548,548,Vanuatu,Vanuatu,Oceania,Melanesia,,Yes,https://www.wikidata.org/wiki/Q686
+NR,nr,australia-oceania,australia-oceania/nr.json,Nauru,matched,NR,NRU,520,520,Nauru,Nauru,Oceania,Micronesia,,Yes,https://www.wikidata.org/wiki/Q697
+NZ,nz,australia-oceania,australia-oceania/nz.json,New Zealand,matched,NZ,NZL,554,554,New Zealand,New Zealand,Oceania,Australia and New Zealand,,Yes,https://www.wikidata.org/wiki/Q664
+PC,pc,australia-oceania,australia-oceania/pc.json,Pitcairn Islands,matched,PN,PCN,612,612,Pitcairn,Pitcairn,Oceania,Polynesia,,Territory of GB,https://www.wikidata.org/wiki/Q35672
+PS,ps,australia-oceania,australia-oceania/ps.json,Palau,matched,PW,PLW,585,585,Palau,Palau,Oceania,Micronesia,,Yes,https://www.wikidata.org/wiki/Q695
+RM,rm,australia-oceania,australia-oceania/rm.json,Marshall Islands,matched,MH,MHL,584,584,Marshall Islands,Marshall Islands,Oceania,Micronesia,,Yes,https://www.wikidata.org/wiki/Q709
+TL,tl,australia-oceania,australia-oceania/tl.json,Tokelau,matched,TK,TKL,772,772,Tokelau,Tokelau,Oceania,Polynesia,,Territory of NZ,https://www.wikidata.org/wiki/Q36823
+TN,tn,australia-oceania,australia-oceania/tn.json,Tonga,matched,TO,TON,776,776,Tonga,Tonga,Oceania,Polynesia,,Yes,https://www.wikidata.org/wiki/Q678
+TV,tv,australia-oceania,australia-oceania/tv.json,Tuvalu,matched,TV,TUV,798,798,Tuvalu,Tuvalu,Oceania,Polynesia,,Yes,https://www.wikidata.org/wiki/Q672
+UM,um,australia-oceania,australia-oceania/um.json,"Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Islands, Palmyra Atoll",unmatched,,,,,,,,,,,
+WF,wf,australia-oceania,australia-oceania/wf.json,Wallis and Futuna,matched,WF,WLF,876,876,Wallis and Futuna Islands,Wallis & Futuna,Oceania,Polynesia,,Territory of FR,https://www.wikidata.org/wiki/Q35555
+WQ,wq,australia-oceania,australia-oceania/wq.json,Wake Island,unmatched,,,,,,,,,,,
+WS,ws,australia-oceania,australia-oceania/ws.json,Samoa,matched,WS,WSM,882,882,Samoa,Samoa,Oceania,Polynesia,,Yes,https://www.wikidata.org/wiki/Q683
+AA,aa,central-america-n-caribbean,central-america-n-caribbean/aa.json,Aruba,matched,AW,ABW,533,533,Aruba,Aruba,Americas,Latin America and the Caribbean,Caribbean,Part of NL,https://www.wikidata.org/wiki/Q21203
+AC,ac,central-america-n-caribbean,central-america-n-caribbean/ac.json,Antigua and Barbuda,matched,AG,ATG,28,28,Antigua and Barbuda,Antigua & Barbuda,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q781
+AV,av,central-america-n-caribbean,central-america-n-caribbean/av.json,Anguilla,matched,AI,AIA,660,660,Anguilla,Anguilla,Americas,Latin America and the Caribbean,Caribbean,Territory of GB,https://www.wikidata.org/wiki/Q25228
+BB,bb,central-america-n-caribbean,central-america-n-caribbean/bb.json,Barbados,matched,BB,BRB,52,52,Barbados,Barbados,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q244
+BF,bf,central-america-n-caribbean,central-america-n-caribbean/bf.json,The Bahamas,matched,BS,BHS,44,44,Bahamas,Bahamas,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q778
+BH,bh,central-america-n-caribbean,central-america-n-caribbean/bh.json,Belize,matched,BZ,BLZ,84,84,Belize,Belize,Americas,Latin America and the Caribbean,Central America,Yes,https://www.wikidata.org/wiki/Q242
+BQ,bq,central-america-n-caribbean,central-america-n-caribbean/bq.json,Navassa Island,unmatched,,,,,,,,,,,
+CJ,cj,central-america-n-caribbean,central-america-n-caribbean/cj.json,Cayman Islands,matched,KY,CYM,136,136,Cayman Islands,Cayman Islands,Americas,Latin America and the Caribbean,Caribbean,Territory of GB,https://www.wikidata.org/wiki/Q5785
+CS,cs,central-america-n-caribbean,central-america-n-caribbean/cs.json,Costa Rica,matched,CR,CRI,188,188,Costa Rica,Costa Rica,Americas,Latin America and the Caribbean,Central America,Yes,https://www.wikidata.org/wiki/Q800
+CU,cu,central-america-n-caribbean,central-america-n-caribbean/cu.json,Cuba,matched,CU,CUB,192,192,Cuba,Cuba,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q241
+DO,do,central-america-n-caribbean,central-america-n-caribbean/do.json,Dominica,matched,DM,DMA,212,212,Dominica,Dominica,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q784
+DR,dr,central-america-n-caribbean,central-america-n-caribbean/dr.json,The Dominican,matched,DO,DOM,214,214,Dominican Republic,Dominican Republic,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q786
+ES,es,central-america-n-caribbean,central-america-n-caribbean/es.json,El Salvador,matched,SV,SLV,222,222,El Salvador,El Salvador,Americas,Latin America and the Caribbean,Central America,Yes,https://www.wikidata.org/wiki/Q792
+GJ,gj,central-america-n-caribbean,central-america-n-caribbean/gj.json,Grenada,matched,GD,GRD,308,308,Grenada,Grenada,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q769
+GT,gt,central-america-n-caribbean,central-america-n-caribbean/gt.json,Guatemala,matched,GT,GTM,320,320,Guatemala,Guatemala,Americas,Latin America and the Caribbean,Central America,Yes,https://www.wikidata.org/wiki/Q774
+HA,ha,central-america-n-caribbean,central-america-n-caribbean/ha.json,Haiti,matched,HT,HTI,332,332,Haiti,Haiti,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q790
+HO,ho,central-america-n-caribbean,central-america-n-caribbean/ho.json,Honduras,matched,HN,HND,340,340,Honduras,Honduras,Americas,Latin America and the Caribbean,Central America,Yes,https://www.wikidata.org/wiki/Q783
+JM,jm,central-america-n-caribbean,central-america-n-caribbean/jm.json,Jamaica,matched,JM,JAM,388,388,Jamaica,Jamaica,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q766
+MH,mh,central-america-n-caribbean,central-america-n-caribbean/mh.json,Montserrat,matched,MS,MSR,500,500,Montserrat,Montserrat,Americas,Latin America and the Caribbean,Caribbean,Territory of GB,https://www.wikidata.org/wiki/Q13353
+NN,nn,central-america-n-caribbean,central-america-n-caribbean/nn.json,Sint Maarten,matched,SX,SXM,534,534,Sint Maarten (Dutch part),Sint Maarten,Americas,Latin America and the Caribbean,Caribbean,Part of NL,https://www.wikidata.org/wiki/Q26273
+NU,nu,central-america-n-caribbean,central-america-n-caribbean/nu.json,Nicaragua,matched,NI,NIC,558,558,Nicaragua,Nicaragua,Americas,Latin America and the Caribbean,Central America,Yes,https://www.wikidata.org/wiki/Q811
+PM,pm,central-america-n-caribbean,central-america-n-caribbean/pm.json,Panama,matched,PA,PAN,591,591,Panama,Panama,Americas,Latin America and the Caribbean,Central America,Yes,https://www.wikidata.org/wiki/Q804
+RN,rn,central-america-n-caribbean,central-america-n-caribbean/rn.json,Saint Martin,matched,MF,MAF,663,663,Saint Martin (French Part),St. Martin,Americas,Latin America and the Caribbean,Caribbean,Part of FR,https://www.wikidata.org/wiki/Q126125
+RQ,rq,central-america-n-caribbean,central-america-n-caribbean/rq.json,Puerto Rico,matched,PR,PRI,630,630,Puerto Rico,Puerto Rico,Americas,Latin America and the Caribbean,Caribbean,Commonwealth of US,https://www.wikidata.org/wiki/Q1183
+SC,sc,central-america-n-caribbean,central-america-n-caribbean/sc.json,Saint Kitts and Nevis,matched,KN,KNA,659,659,Saint Kitts and Nevis,St. Kitts & Nevis,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q763
+ST,st,central-america-n-caribbean,central-america-n-caribbean/st.json,Saint Lucia,matched,LC,LCA,662,662,Saint Lucia,St. Lucia,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q760
+TB,tb,central-america-n-caribbean,central-america-n-caribbean/tb.json,Saint Barthelemy,matched,BL,BLM,652,652,Saint Barthélemy,St. Barthélemy,Americas,Latin America and the Caribbean,Caribbean,Part of FR,https://www.wikidata.org/wiki/Q25362
+TD,td,central-america-n-caribbean,central-america-n-caribbean/td.json,Trinidad and Tobago,matched,TT,TTO,780,780,Trinidad and Tobago,Trinidad & Tobago,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q754
+TK,tk,central-america-n-caribbean,central-america-n-caribbean/tk.json,Turks and Caicos Islands,matched,TC,TCA,796,796,Turks and Caicos Islands,Turks & Caicos Islands,Americas,Latin America and the Caribbean,Caribbean,Territory of GB,https://www.wikidata.org/wiki/Q18221
+UC,uc,central-america-n-caribbean,central-america-n-caribbean/uc.json,Curacao,matched,CW,CUW,531,531,Curaçao,Curaçao,Americas,Latin America and the Caribbean,Caribbean,Part of NL,https://www.wikidata.org/wiki/Q25279
+VC,vc,central-america-n-caribbean,central-america-n-caribbean/vc.json,Saint Vincent and the Grenadines,matched,VC,VCT,670,670,Saint Vincent and the Grenadines,St. Vincent & Grenadines,Americas,Latin America and the Caribbean,Caribbean,Yes,https://www.wikidata.org/wiki/Q757
+VI,vi,central-america-n-caribbean,central-america-n-caribbean/vi.json,British Virgin Islands,matched,VG,VGB,92,92,British Virgin Islands,British Virgin Islands,Americas,Latin America and the Caribbean,Caribbean,Territory of GB,https://www.wikidata.org/wiki/Q25305
+VQ,vq,central-america-n-caribbean,central-america-n-caribbean/vq.json,Virgin Islands,matched,VI,VIR,850,850,United States Virgin Islands,U.S. Virgin Islands,Americas,Latin America and the Caribbean,Caribbean,Territory of US,https://www.wikidata.org/wiki/Q11703
+AJ,aj,central-asia,central-asia/aj.json,Azerbaijan,matched,AZ,AZE,31,31,Azerbaijan,Azerbaijan,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q227
+AM,am,central-asia,central-asia/am.json,Armenia,matched,AM,ARM,51,51,Armenia,Armenia,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q399
+GG,gg,central-asia,central-asia/gg.json,Georgia,matched,GE,GEO,268,268,Georgia,Georgia,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q230
+KG,kg,central-asia,central-asia/kg.json,Kyrgyzstan,matched,KG,KGZ,417,417,Kyrgyzstan,Kyrgyzstan,Asia,Central Asia,,Yes,https://www.wikidata.org/wiki/Q813
+KZ,kz,central-asia,central-asia/kz.json,Kazakhstan,matched,KZ,KAZ,398,398,Kazakhstan,Kazakhstan,Asia,Central Asia,,Yes,https://www.wikidata.org/wiki/Q232
+RS,rs,central-asia,central-asia/rs.json,Russia,matched,RU,RUS,643,643,Russian Federation,Russia,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q159
+TI,ti,central-asia,central-asia/ti.json,Tajikistan,matched,TJ,TJK,762,762,Tajikistan,Tajikistan,Asia,Central Asia,,Yes,https://www.wikidata.org/wiki/Q863
+TX,tx,central-asia,central-asia/tx.json,Turkmenistan,matched,TM,TKM,795,795,Turkmenistan,Turkmenistan,Asia,Central Asia,,Yes,https://www.wikidata.org/wiki/Q874
+UZ,uz,central-asia,central-asia/uz.json,Uzbekistan,matched,UZ,UZB,860,860,Uzbekistan,Uzbekistan,Asia,Central Asia,,Yes,https://www.wikidata.org/wiki/Q265
+BM,bm,east-n-southeast-asia,east-n-southeast-asia/bm.json,Burma,matched,MM,MMR,104,104,Myanmar,Myanmar,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q836
+BX,bx,east-n-southeast-asia,east-n-southeast-asia/bx.json,Brunei,matched,BN,BRN,96,96,Brunei Darussalam,Brunei,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q921
+CB,cb,east-n-southeast-asia,east-n-southeast-asia/cb.json,Cambodia,matched,KH,KHM,116,116,Cambodia,Cambodia,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q424
+CH,ch,east-n-southeast-asia,east-n-southeast-asia/ch.json,China,matched,CN,CHN,156,156,China,China,Asia,Eastern Asia,,Yes,https://www.wikidata.org/wiki/Q148
+HK,hk,east-n-southeast-asia,east-n-southeast-asia/hk.json,Hong Kong,matched,HK,HKG,344,344,"China, Hong Kong Special Administrative Region",Hong Kong,Asia,Eastern Asia,,Part of CN,https://www.wikidata.org/wiki/Q8646
+ID,id,east-n-southeast-asia,east-n-southeast-asia/id.json,Indonesia,matched,ID,IDN,360,360,Indonesia,Indonesia,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q252
+JA,ja,east-n-southeast-asia,east-n-southeast-asia/ja.json,Japan,matched,JP,JPN,392,392,Japan,Japan,Asia,Eastern Asia,,Yes,https://www.wikidata.org/wiki/Q17
+KN,kn,east-n-southeast-asia,east-n-southeast-asia/kn.json,North Korea,matched,KP,PRK,408,408,Democratic People's Republic of Korea,North Korea,Asia,Eastern Asia,,Yes,https://www.wikidata.org/wiki/Q423
+KS,ks,east-n-southeast-asia,east-n-southeast-asia/ks.json,South Korea,matched,KR,KOR,410,410,Republic of Korea,South Korea,Asia,Eastern Asia,,Yes,https://www.wikidata.org/wiki/Q884
+LA,la,east-n-southeast-asia,east-n-southeast-asia/la.json,Laos,matched,LA,LAO,418,418,Lao People's Democratic Republic,Laos,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q819
+MC,mc,east-n-southeast-asia,east-n-southeast-asia/mc.json,Macau,matched,MO,MAC,446,446,"China, Macao Special Administrative Region",Macao,Asia,Eastern Asia,,Part of CN,https://www.wikidata.org/wiki/Q14773
+MG,mg,east-n-southeast-asia,east-n-southeast-asia/mg.json,Mongolia,matched,MN,MNG,496,496,Mongolia,Mongolia,Asia,Eastern Asia,,Yes,https://www.wikidata.org/wiki/Q711
+MY,my,east-n-southeast-asia,east-n-southeast-asia/my.json,Malaysia,matched,MY,MYS,458,458,Malaysia,Malaysia,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q833
+PF,pf,east-n-southeast-asia,east-n-southeast-asia/pf.json,Paracel Islands,unmatched,,,,,,,,,,,
+PG,pg,east-n-southeast-asia,east-n-southeast-asia/pg.json,Spratly Islands,unmatched,,,,,,,,,,,
+PP,pp,east-n-southeast-asia,east-n-southeast-asia/pp.json,Papua New Guinea,matched,PG,PNG,598,598,Papua New Guinea,Papua New Guinea,Oceania,Melanesia,,Yes,https://www.wikidata.org/wiki/Q691
+RP,rp,east-n-southeast-asia,east-n-southeast-asia/rp.json,Philippines,matched,PH,PHL,608,608,Philippines,Philippines,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q928
+SN,sn,east-n-southeast-asia,east-n-southeast-asia/sn.json,Singapore,matched,SG,SGP,702,702,Singapore,Singapore,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q334
+TH,th,east-n-southeast-asia,east-n-southeast-asia/th.json,Thailand,matched,TH,THA,764,764,Thailand,Thailand,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q869
+TT,tt,east-n-southeast-asia,east-n-southeast-asia/tt.json,Timor-Leste,matched,TL,TLS,626,626,Timor-Leste,Timor-Leste,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q574
+TW,tw,east-n-southeast-asia,east-n-southeast-asia/tw.json,Taiwan,matched,TW,TWN,158,158,Taiwan,Taiwan,Asia,Eastern Asia,,Yes,https://www.wikidata.org/wiki/Q865
+VM,vm,east-n-southeast-asia,east-n-southeast-asia/vm.json,Vietnam,matched,VN,VNM,704,704,Viet Nam,Vietnam,Asia,South-eastern Asia,,Yes,https://www.wikidata.org/wiki/Q881
+AL,al,europe,europe/al.json,Albania,matched,AL,ALB,8,8,Albania,Albania,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q222
+AN,an,europe,europe/an.json,Andorra,matched,AD,AND,20,20,Andorra,Andorra,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q228
+AU,au,europe,europe/au.json,Austria,matched,AT,AUT,40,40,Austria,Austria,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q40
+AX,ax,europe,europe/ax.json,Akrotiri,unmatched,,,,,,,,,,,
+BE,be,europe,europe/be.json,Belgium,matched,BE,BEL,56,56,Belgium,Belgium,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q31
+BK,bk,europe,europe/bk.json,Bosnia and Herzegovina,matched,BA,BIH,70,70,Bosnia and Herzegovina,Bosnia,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q225
+BO,bo,europe,europe/bo.json,Belarus,matched,BY,BLR,112,112,Belarus,Belarus,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q184
+BU,bu,europe,europe/bu.json,Bulgaria,matched,BG,BGR,100,100,Bulgaria,Bulgaria,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q219
+CY,cy,europe,europe/cy.json,Cyprus,matched,CY,CYP,196,196,Cyprus,Cyprus,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q229
+DA,da,europe,europe/da.json,Denmark,matched,DK,DNK,208,208,Denmark,Denmark,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q35
+DX,dx,europe,europe/dx.json,Dhekelia,unmatched,,,,,,,,,,,
+EE,ee,europe,europe/ee.json,ee,unmatched,,,,,,,,,,,
+EI,ei,europe,europe/ei.json,Ireland,matched,IE,IRL,372,372,Ireland,Ireland,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q27
+EN,en,europe,europe/en.json,Estonia,matched,EE,EST,233,233,Estonia,Estonia,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q191
+EZ,ez,europe,europe/ez.json,Czechia,matched,CZ,CZE,203,203,Czechia,Czechia,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q213
+FI,fi,europe,europe/fi.json,Finland,matched,FI,FIN,246,246,Finland,Finland,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q33
+FO,fo,europe,europe/fo.json,Faroe Islands,matched,FO,FRO,234,234,Faroe Islands,Faroe Islands,Europe,Northern Europe,,Part of DK,https://www.wikidata.org/wiki/Q4628
+FR,fr,europe,europe/fr.json,France,matched,FR,FRA,250,250,France,France,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q142
+GI,gi,europe,europe/gi.json,Gibraltar,matched,GI,GIB,292,292,Gibraltar,Gibraltar,Europe,Southern Europe,,Territory of GB,https://www.wikidata.org/wiki/Q1410
+GK,gk,europe,europe/gk.json,Guernsey,matched,GG,GGY,831,831,Guernsey,Guernsey,Europe,Northern Europe,,Crown dependency of GB,https://www.wikidata.org/wiki/Q25230
+GM,gm,europe,europe/gm.json,Germany,matched,DE,DEU,276,276,Germany,Germany,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q183
+GR,gr,europe,europe/gr.json,Greece,matched,GR,GRC,300,300,Greece,Greece,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q41
+HR,hr,europe,europe/hr.json,Croatia,matched,HR,HRV,191,191,Croatia,Croatia,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q224
+HU,hu,europe,europe/hu.json,Hungary,matched,HU,HUN,348,348,Hungary,Hungary,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q28
+IC,ic,europe,europe/ic.json,Iceland,matched,IS,ISL,352,352,Iceland,Iceland,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q189
+IM,im,europe,europe/im.json,Isle of Man,matched,IM,IMN,833,833,Isle of Man,Isle of Man,Europe,Northern Europe,,Crown dependency of GB,https://www.wikidata.org/wiki/Q9676
+IT,it,europe,europe/it.json,Italy,matched,IT,ITA,380,380,Italy,Italy,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q38
+JE,je,europe,europe/je.json,Jersey,matched,JE,JEY,832,832,Jersey,Jersey,Europe,Northern Europe,,Crown dependency of GB,https://www.wikidata.org/wiki/Q785
+JN,jn,europe,europe/jn.json,Jan Mayen,matched,SJ,SJM,744,744,Svalbard and Jan Mayen Islands,Svalbard & Jan Mayen,Europe,Northern Europe,,Territory of NO,https://www.wikidata.org/wiki/Q842829
+KV,kv,europe,europe/kv.json,Kosovo,matched,RS,SRB,688,688,Serbia,Serbia,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q403
+LG,lg,europe,europe/lg.json,Latvia,matched,LV,LVA,428,428,Latvia,Latvia,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q211
+LH,lh,europe,europe/lh.json,Lithuania,matched,LT,LTU,440,440,Lithuania,Lithuania,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q37
+LO,lo,europe,europe/lo.json,Slovakia,matched,SK,SVK,703,703,Slovakia,Slovakia,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q214
+LS,ls,europe,europe/ls.json,Liechtenstein,matched,LI,LIE,438,438,Liechtenstein,Liechtenstein,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q347
+LU,lu,europe,europe/lu.json,Luxembourg,matched,LU,LUX,442,442,Luxembourg,Luxembourg,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q32
+MD,md,europe,europe/md.json,Moldova,matched,MD,MDA,498,498,Republic of Moldova,Moldova,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q217
+MJ,mj,europe,europe/mj.json,Montenegro,matched,ME,MNE,499,499,Montenegro,Montenegro,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q236
+MK,mk,europe,europe/mk.json,North Macedonia,matched,MK,MKD,807,807,North Macedonia,North Macedonia,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q221
+MN,mn,europe,europe/mn.json,Monaco,matched,MC,MCO,492,492,Monaco,Monaco,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q235
+MT,mt,europe,europe/mt.json,Malta,matched,MT,MLT,470,470,Malta,Malta,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q233
+NL,nl,europe,europe/nl.json,Netherlands,matched,NL,NLD,528,528,Netherlands,Netherlands,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q55
+NO,no,europe,europe/no.json,Norway,matched,NO,NOR,578,578,Norway,Norway,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q20
+PL,pl,europe,europe/pl.json,Poland,matched,PL,POL,616,616,Poland,Poland,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q36
+PO,po,europe,europe/po.json,Portugal,matched,PT,PRT,620,620,Portugal,Portugal,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q45
+RI,ri,europe,europe/ri.json,Serbia,matched,RS,SRB,688,688,Serbia,Serbia,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q403
+RO,ro,europe,europe/ro.json,Romania,matched,RO,ROU,642,642,Romania,Romania,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q218
+SI,si,europe,europe/si.json,Slovenia,matched,SI,SVN,705,705,Slovenia,Slovenia,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q215
+SM,sm,europe,europe/sm.json,San Marino,matched,SM,SMR,674,674,San Marino,San Marino,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q238
+SP,sp,europe,europe/sp.json,Spain,matched,ES,ESP,724,724,Spain,Spain,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q29
+SV,sv,europe,europe/sv.json,"Svalbard (sometimes referred to as Spitsbergen, the largest island in the archipelago)",matched,SJ,SJM,744,744,Svalbard and Jan Mayen Islands,Svalbard & Jan Mayen,Europe,Northern Europe,,Territory of NO,https://www.wikidata.org/wiki/Q842829
+SW,sw,europe,europe/sw.json,Sweden,matched,SE,SWE,752,752,Sweden,Sweden,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q34
+SZ,sz,europe,europe/sz.json,Switzerland,matched,CH,CHE,756,756,Switzerland,Switzerland,Europe,Western Europe,,Yes,https://www.wikidata.org/wiki/Q39
+UK,uk,europe,europe/uk.json,United Kingdom,matched,GB,GBR,826,826,United Kingdom of Great Britain and Northern Ireland,UK,Europe,Northern Europe,,Yes,https://www.wikidata.org/wiki/Q145
+UP,up,europe,europe/up.json,Ukraine,matched,UA,UKR,804,804,Ukraine,Ukraine,Europe,Eastern Europe,,Yes,https://www.wikidata.org/wiki/Q212
+VT,vt,europe,europe/vt.json,Holy See (Vatican City),matched,VA,VAT,336,336,Holy See,Vatican City,Europe,Southern Europe,,Yes,https://www.wikidata.org/wiki/Q237
+CATEGORIES,categories,meta,meta/categories.json,categories,unmatched,,,,,,,,,,,
+AE,ae,middle-east,middle-east/ae.json,none,matched,AE,ARE,784,784,United Arab Emirates,United Arab Emirates,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q878
+BA,ba,middle-east,middle-east/ba.json,Bahrain,matched,BH,BHR,48,48,Bahrain,Bahrain,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q398
+GZ,gz,middle-east,middle-east/gz.json,"Gaza, Gaza Strip",matched,PS,PSE,275,275,State of Palestine,Palestine,Asia,Western Asia,,In contention,https://www.wikidata.org/wiki/Q219060
+IR,ir,middle-east,middle-east/ir.json,Iran,matched,IR,IRN,364,364,Iran (Islamic Republic of),Iran,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q794
+IS,is,middle-east,middle-east/is.json,Israel,matched,IL,ISR,376,376,Israel,Israel,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q801
+IZ,iz,middle-east,middle-east/iz.json,Iraq,matched,IQ,IRQ,368,368,Iraq,Iraq,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q796
+JO,jo,middle-east,middle-east/jo.json,Jordan,matched,JO,JOR,400,400,Jordan,Jordan,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q810
+KU,ku,middle-east,middle-east/ku.json,Kuwait,matched,KW,KWT,414,414,Kuwait,Kuwait,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q817
+LE,le,middle-east,middle-east/le.json,Lebanon,matched,LB,LBN,422,422,Lebanon,Lebanon,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q822
+MU,mu,middle-east,middle-east/mu.json,Oman,matched,OM,OMN,512,512,Oman,Oman,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q842
+QA,qa,middle-east,middle-east/qa.json,Qatar,matched,QA,QAT,634,634,Qatar,Qatar,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q846
+SA,sa,middle-east,middle-east/sa.json,Saudi Arabia,matched,SA,SAU,682,682,Saudi Arabia,Saudi Arabia,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q851
+SY,sy,middle-east,middle-east/sy.json,Syria,matched,SY,SYR,760,760,Syrian Arab Republic,Syria,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q858
+TU,tu,middle-east,middle-east/tu.json,Turkey,matched,TR,TUR,792,792,Türkiye,Türkiye,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q43
+WE,we,middle-east,middle-east/we.json,West Bank,matched,PS,PSE,275,275,State of Palestine,Palestine,Asia,Western Asia,,In contention,https://www.wikidata.org/wiki/Q219060
+YM,ym,middle-east,middle-east/ym.json,Yemen,matched,YE,YEM,887,887,Yemen,Yemen,Asia,Western Asia,,Yes,https://www.wikidata.org/wiki/Q805
+BD,bd,north-america,north-america/bd.json,Bermuda,matched,BM,BMU,60,60,Bermuda,Bermuda,Americas,Northern America,,Territory of GB,https://www.wikidata.org/wiki/Q23635
+CA,ca,north-america,north-america/ca.json,Canada,matched,CA,CAN,124,124,Canada,Canada,Americas,Northern America,,Yes,https://www.wikidata.org/wiki/Q16
+GL,gl,north-america,north-america/gl.json,Greenland,matched,GL,GRL,304,304,Greenland,Greenland,Americas,Northern America,,Part of DK,https://www.wikidata.org/wiki/Q223
+IP,ip,north-america,north-america/ip.json,Clipperton Island,unmatched,,,,,,,,,,,
+MX,mx,north-america,north-america/mx.json,Mexico,matched,MX,MEX,484,484,Mexico,Mexico,Americas,Latin America and the Caribbean,Central America,Yes,https://www.wikidata.org/wiki/Q96
+SB,sb,north-america,north-america/sb.json,Saint Pierre and Miquelon,matched,PM,SPM,666,666,Saint Pierre and Miquelon,St. Pierre & Miquelon,Americas,Northern America,,Part of FR,https://www.wikidata.org/wiki/Q34617
+US,us,north-america,north-america/us.json,United States,matched,US,USA,840,840,United States of America,US,Americas,Northern America,,Yes,https://www.wikidata.org/wiki/Q30
+OO,oo,oceans,oceans/oo.json,oo,unmatched,,,,,,,,,,,
+XO,xo,oceans,oceans/xo.json,xo,unmatched,,,,,,,,,,,
+XQ,xq,oceans,oceans/xq.json,xq,unmatched,,,,,,,,,,,
+ZH,zh,oceans,oceans/zh.json,zh,unmatched,,,,,,,,,,,
+ZN,zn,oceans,oceans/zn.json,zn,unmatched,,,,,,,,,,,
+AR,ar,south-america,south-america/ar.json,Argentina,matched,AR,ARG,32,32,Argentina,Argentina,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q414
+BL,bl,south-america,south-america/bl.json,Bolivia,matched,BO,BOL,68,68,Bolivia (Plurinational State of),Bolivia,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q750
+BR,br,south-america,south-america/br.json,Brazil,matched,BR,BRA,76,76,Brazil,Brazil,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q155
+CI,ci,south-america,south-america/ci.json,Chile,matched,CL,CHL,152,152,Chile,Chile,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q298
+CO,co,south-america,south-america/co.json,Colombia,matched,CO,COL,170,170,Colombia,Colombia,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q739
+EC,ec,south-america,south-america/ec.json,Ecuador,matched,EC,ECU,218,218,Ecuador,Ecuador,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q736
+FK,fk,south-america,south-america/fk.json,Falkland Islands (Islas Malvinas),matched,FK,FLK,238,238,Falkland Islands,Falkland Islands,Americas,Latin America and the Caribbean,South America,Territory of GB,https://www.wikidata.org/wiki/Q9648
+GY,gy,south-america,south-america/gy.json,Guyana,matched,GY,GUY,328,328,Guyana,Guyana,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q734
+NS,ns,south-america,south-america/ns.json,Suriname,matched,SR,SUR,740,740,Suriname,Suriname,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q730
+PA,pa,south-america,south-america/pa.json,Paraguay,matched,PY,PRY,600,600,Paraguay,Paraguay,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q733
+PE,pe,south-america,south-america/pe.json,Peru,matched,PE,PER,604,604,Peru,Peru,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q419
+SX,sx,south-america,south-america/sx.json,South Georgia and South Sandwich Islands,matched,GS,SGS,239,239,South Georgia and the South Sandwich Islands,South Georgia & South Sandwich Islands,Americas,Latin America and the Caribbean,South America,Territory of GB,https://www.wikidata.org/wiki/Q35086
+UY,uy,south-america,south-america/uy.json,Uruguay,matched,UY,URY,858,858,Uruguay,Uruguay,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q77
+VE,ve,south-america,south-america/ve.json,Venezuela,matched,VE,VEN,862,862,Venezuela (Bolivarian Republic of),Venezuela,Americas,Latin America and the Caribbean,South America,Yes,https://www.wikidata.org/wiki/Q717
+AF,af,south-asia,south-asia/af.json,Afghanistan,matched,AF,AFG,4,4,Afghanistan,Afghanistan,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q889
+BG,bg,south-asia,south-asia/bg.json,Bangladesh,matched,BD,BGD,50,50,Bangladesh,Bangladesh,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q902
+BT,bt,south-asia,south-asia/bt.json,Bhutan,matched,BT,BTN,64,64,Bhutan,Bhutan,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q917
+CE,ce,south-asia,south-asia/ce.json,Sri Lanka,matched,LK,LKA,144,144,Sri Lanka,Sri Lanka,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q854
+IN,in,south-asia,south-asia/in.json,India,matched,IN,IND,356,356,India,India,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q668
+IO,io,south-asia,south-asia/io.json,none,matched,IO,IOT,86,86,British Indian Ocean Territory,British Indian Ocean Territory,Africa,Sub-Saharan Africa,Eastern Africa,Territory of GB,https://www.wikidata.org/wiki/Q43448
+MV,mv,south-asia,south-asia/mv.json,Maldives,matched,MV,MDV,462,462,Maldives,Maldives,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q826
+NP,np,south-asia,south-asia/np.json,Nepal,matched,NP,NPL,524,524,Nepal,Nepal,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q837
+PK,pk,south-asia,south-asia/pk.json,Pakistan,matched,PK,PAK,586,586,Pakistan,Pakistan,Asia,Southern Asia,,Yes,https://www.wikidata.org/wiki/Q843
+XX,xx,world,world/xx.json,xx,unmatched,,,,,,,,,,,
