@@ -29,7 +29,7 @@ AGENTS = {
         "key": "gemini",
         "name": "Google Gemini / Antigravity (agy)",
         "out_file": DRAFTS_DIR / "classified_gemini.csv",
-        "prompt": """Follow the operational codebook in @.agents/skills/middle-power-classifier/SKILL.md to classify every row in @ `country-code-factbook.csv` [link](https://github.com/hanteng/factbook.json/blob/master/data/external/country-code-factbook.csv)and save the completed table to `data/review/drafts/classified_gemini.csv`.
+        "prompt": """Follow the operational codebook in `SKILL.md` or @.agents/skills/middle-power-classifier/SKILL.md to classify every row in `country-code-factbook.csv` [link](https://github.com/hanteng/factbook.json/blob/master/data/external/country-code-factbook.csv) or @.agents/skills/middle-power-classifier/SKILL.md and then export (chat mode) or save (code agent mode) the completed table to `classified_gemini.csv` (chat mode) `data/review/drafts/classified_gemini.csv (code agent mode)`.
 
 Instructions:
 1. Read @.agents/skills/middle-power-classifier/SKILL.md and @data/external/country-code-factbook.csv.
