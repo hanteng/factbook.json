@@ -1,4 +1,20 @@
-# 
+# Working Outcome Milestones
+
+## 262 rows all verified for each exported coding/labellijng
+
+```
+========================================================================
+[1] Google Gemini / Antigravity (agy) -> READY (262 rows verified)
+[2] Claude (Claude Code / Desktop)   -> READY (262 rows verified)
+[3] GitHub Copilot (Agent / Edits Mode) -> READY (262 rows verified)
+========================================================================
+Commands: [1] Gemini prompt  [2] Claude prompt  [3] Copilot prompt  [c] Re-check  [q] Quit
+
+Select option > 
+```
+
+
+# Working
 
 Here are two interactive Python CLI scripts for Positron that manage your Human-in-the-Loop (HITL) multi-model workflow—the first dispatches tailored prompts and verifies saved CSV drafts from Gemini, Claude, and Copilot, and the second compares 2–3 drafts side-by-side so you can interactively inspect and resolve every disagreement.
 

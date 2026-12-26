@@ -39,16 +39,16 @@ Instructions:
     },
     "2": {
         "key": "claude",
-        "name": "Claude (Claude Code / Desktop)",
+        "name": "Claude (Claude Chat / Code)",
         "out_file": DRAFTS_DIR / "classified_claude.csv",
-        "prompt": """Use your file tools to read `.agents/skills/middle-power-classifier/SKILL.md` and `data/external/country-code-factbook.csv`.
+        "prompt": """Use your file tools to read `SKILL.md` / `.agents/skills/middle-power-classifier/SKILL.md` and `country-code-factbook.csv` / `data/external/country-code-factbook.csv`.
 
-Classify all rows in `data/external/country-code-factbook.csv` directly into `data/review/drafts/classified_claude.csv` without opening any JSON files or writing Python scripts.
+Classify all rows in `country-code-factbook.csv` directly into `classified_claude.csv` / `data/review/drafts/classified_claude.csv`.
 
-Rules:
+Data Coding (Labeling) Rules:
 1. Apply Steps 1–6 and the orthogonal dimensions (`agency_mechanism`, `order_orientation`) from `SKILL.md` using `official_name_en`, `factbook_name`, `ISO3166-1-Alpha-3`, `gec_code`, `Region Name`, `Sub-region Name`, and `is_independent`.
 2. Preserve all original columns and append: `power_tier`, `power_tier_zh`, `sub_category`, `agency_mechanism`, `order_orientation`, `strategic_summary_en`, `strategic_summary_zh` (Traditional Chinese / 繁體中文), and `review_status`.
-3. Write the completed CSV to `data/review/drafts/classified_claude.csv`.""",
+3. Export/Write the completed CSV to `classified_claude.csv` / `data/review/drafts/classified_claude.csv`.""",
     },
     "3": {
         "key": "copilot",
