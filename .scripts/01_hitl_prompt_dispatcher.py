@@ -29,7 +29,7 @@ AGENTS = {
         "key": "gemini",
         "name": "Google Gemini / Antigravity (agy)",
         "out_file": DRAFTS_DIR / "classified_gemini.csv",
-        "prompt": """Follow the operational codebook in @.agents/skills/middle-power-classifier/SKILL.md to classify every row in @data/external/country-code-factbook.csv and save the completed table to `data/review/drafts/classified_gemini.csv`.
+        "prompt": """Follow the operational codebook in @.agents/skills/middle-power-classifier/SKILL.md to classify every row in @ `country-code-factbook.csv` [link](https://github.com/hanteng/factbook.json/blob/master/data/external/country-code-factbook.csv)and save the completed table to `data/review/drafts/classified_gemini.csv`.
 
 Instructions:
 1. Read @.agents/skills/middle-power-classifier/SKILL.md and @data/external/country-code-factbook.csv.
@@ -52,14 +52,14 @@ Rules:
     },
     "3": {
         "key": "copilot",
-        "name": "GitHub Copilot (Agent / Edits Mode)",
+        "name": "Microsoft/GitHub Copilot (Agent / Edits Mode)",
         "out_file": DRAFTS_DIR / "classified_copilot.csv",
-        "prompt": """Follow the classification codebook in #file:.agents/skills/middle-power-classifier/SKILL.md to classify every row in #file:data/external/country-code-factbook.csv and save the result directly to `data/review/drafts/classified_copilot.csv`.
+        "prompt": """Follow the classification codebook in  `SKILL.md`  [link](https://github.com/hanteng/factbook.json/blob/master/.agents/skills/middle-power-classifier/SKILL.md) to classify every row in  `country-code-factbook.csv` [link](https://github.com/hanteng/factbook.json/blob/master/data/external/country-code-factbook.csv)and save the result directly to `data/review/drafts/classified_copilot.csv`.
 
 Constraints:
 - Work strictly from the CSV columns (`gec_code`, `gec_lower`, `ISO3166-1-Alpha-3`, `official_name_en`, `factbook_name`, `Region Name`, `Sub-region Name`, `is_independent`) and `SKILL.md`. Do NOT read JSON files or generate Python scripts.
 - Preserve all original columns and append: `power_tier`, `power_tier_zh`, `sub_category`, `agency_mechanism`, `order_orientation`, `strategic_summary_en`, `strategic_summary_zh` (Traditional Chinese), and `review_status`.
-- Save the complete table to `data/review/drafts/classified_copilot.csv`.""",
+- Export the complete data here (suggested filename `classified_copilot.csv`) if Chat Mode or save it to `data/review/drafts/classified_copilot.csv` if Agent / Edits Mode.""",
     },
 }
 

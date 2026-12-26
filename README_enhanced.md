@@ -14,7 +14,7 @@ pip install pandas pydantic google-genai
 python .scripts/00_harmonize_codes.py
 
 
-Note. generating data/external/country-code-factbook.csv as a single flat master crosswalk table —it gives Python, R, and human reviewers one canonical lookup file without scanning 260+ JSONs.
+Note. generating  `country-code-factbook.csv` [link](https://github.com/hanteng/factbook.json/blob/master/data/external/country-code-factbook.csv)as a single flat master crosswalk table —it gives Python, R, and human reviewers one canonical lookup file without scanning 260+ JSONs.
 
 This audit table is super revealing—every single one of the 26 discrepancy rows (18 factbook_only + 8 iso_only) makes complete geopolitical and structural sense.
 Even better: Kosovo (kv) and West Bank (we) already matched cleanly via your comma-separated FIPS splitter (SRB has "RI,KV" and PSE has "GZ,WE"). What remains are just three distinct buckets:
