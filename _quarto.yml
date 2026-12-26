@@ -1,0 +1,20 @@
+project:
+  type: website
+  render:
+    - index.qmd
+  resources:
+    - "data/**"
+    
+website:
+  title: "Middle Power Factbook"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Data Explorer
+    right:
+      - icon: github
+        href: https://github.com<your-username>/factbook.json
+
+format:
+  html:
+    toc: false

@@ -1,0 +1,95 @@
+---
+title: "Factbook Explorer"
+format:
+  html:
+    page-layout: full
+    theme: cosmo
+---
+
+Explore the harmonized CIA World Factbook dataset and Middle Power profiles.
+
+```{ojs}
+//| echo: false
+master = await d3.csv("data/external/country-code-factbook.csv")
+
+// Safely load review CSV if it exists; otherwise return an empty array
+review = {
+  try {
+    return await d3.csv("data/review/middle_power_review.csv");
+  } catch (e) {
+    return [];
+  }
+}
+
+joined = master.map(m => {
+  const rev = review.find(r => r.gec_code === m.gec_lower) || {};
+  return {
+    ...m,
+    middle_power_tier: rev.middle_power_tier || "Pending AI/Review",
+    review_status: rev.review_status || "unreviewed"
+  };
+})
+
+viewof search = Inputs.search(joined, {
+  placeholder: "Search by country, ISO3, GEC, or sub-region..."
+})
+
+viewof statusFilter = Inputs.select(
+  ["All", "Yes", "No"],
+  { label: "Sovereign State (is_independent):", value: "Yes" }
+)
+
+filtered = search.filter(d =>
+  statusFilter === "All" ? true : d.is_independent === statusFilter
+)
+
+viewof selectedRow = Inputs.table(filtered, {
+  columns: [
+    "gec_code",
+    "ISO3166-1-Alpha-3",
+    "official_name_en",
+    "Sub-region Name",
+    "middle_power_tier",
+    "review_status"
+  ],
+  header: {
+    gec_code: "GEC",
+    "ISO3166-1-Alpha-3": "ISO3",
+    official_name_en: "Country",
+    "Sub-region Name": "Sub-region",
+    middle_power_tier: "Middle Power Tier",
+    review_status: "Status"
+  },
+  multiple: false,
+  rows: 15
+})
+```
+
+### Selected Country JSON Inspector
+
+```{ojs}
+//| echo: false
+html`<div>
+  ${selectedRow
+    ? html`<p>Viewing: <strong>${selectedRow.official_name_en || selectedRow.factbook_name}</strong> (<code>${selectedRow.rel_path}</code>)</p>`
+    : html`<p><em>Click any row in the table above to inspect its JSON record.</em></p>`}
+</div>`
+
+selectedJson = {
+  if (!selectedRow || !selectedRow.rel_path) return null;
+  // Try enriched JSON first; fall back to harmonized JSON if not enriched yet
+  for (const folder of ["data/enriched", "data/harmonized"]) {
+    try {
+      const resp = await fetch(`${folder}/${selectedRow.rel_path}`);
+      if (resp.ok) return await resp.json();
+    } catch (e) {}
+  }
+  return { error: "JSON file not found in _site/data/. Check _quarto.yml resources." };
+}
+
+selectedJson ? Inputs.textarea({
+  value: JSON.stringify(selectedJson, null, 2),
+  rows: 22,
+  disabled: true
+}) : ""
+```

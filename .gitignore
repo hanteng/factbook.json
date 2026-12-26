@@ -1,0 +1,11 @@
+/.quarto/
+**/*.quarto_ipynb
+
+# Working
+
+/data/
+
+# Publishing
+
+/_site/
+

@@ -64,3 +64,114 @@ Why the Remaining 7 iso_only Rows Are Fine As-Is
 • U.S. Minor Outlying Islands (UMI) is now mapped via UM, WQ, and BQ in gec_overrides.csv above. [1] (https://www.wikidata.org/wiki/Q5689), [2] (https://www.wikidata.org/wiki/Q27561), [3] (https://www.wikidata.org/wiki/Q3769), [4] (https://www.wikidata.org/wiki/Q17012), [5] (https://www.wikidata.org/wiki/Q17054), [6] (https://www.wikidata.org/wiki/Q17063), [7] (https://www.wikidata.org/wiki/Q17070), [8] (https://www.wikidata.org/wiki/Q16645)
 If you'd like, I can share:
 The complete, final scripts/00_harmonize_codes.py incorporating "meta" exclusion, gec_overrides.csv (entity_type), and both CSV outputsAn updated scripts/01_enrich_gemini.py pre-filtered to sovereign states (is_independent == "Yes") so you only enrich actual countries
+
+
+## Interactive Explorer Page (index.qmd)
+
+---
+title: "Factbook Explorer"
+format:
+  html:
+    page-layout: full
+    theme: cosmo
+---
+
+Explore the harmonized CIA World Factbook dataset and AI/human-reviewed Middle Power classifications.
+
+```{ojs}
+//| echo: false
+master = FileAttachment("data/external/country-code-factbook.csv").csv()
+review = FileAttachment("data/review/middle_power_review.csv").csv()
+
+// Join master crosswalk with review labels on gec_lower
+joined = master.map(m => {
+  const rev = review.find(r => r.gec_code === m.gec_lower) || {};
+  return { ...m, ...rev };
+})
+
+viewof search = Inputs.search(joined, {
+  placeholder: "Search by country, ISO3, GEC, or region..."
+})
+
+viewof statusFilter = Inputs.select(
+  ["All", "Yes", "No", "Territory"],
+  { label: "Sovereign Status (is_independent):", value: "Yes" }
+)
+
+filtered = search.filter(d =>
+  statusFilter === "All" ? true : d.is_independent === statusFilter
+)
+
+viewof selectedRow = Inputs.table(filtered, {
+  columns: [
+    "gec_code",
+    "ISO3166-1-Alpha-3",
+    "official_name_en",
+    "Sub-region Name",
+    "middle_power_tier",
+    "review_status"
+  ],
+  header: {
+    gec_code: "GEC",
+    "ISO3166-1-Alpha-3": "ISO3",
+    official_name_en: "Country",
+    "Sub-region Name": "Sub-region",
+    middle_power_tier: "Middle Power Tier",
+    review_status: "Review Status"
+  },
+  multiple: false,
+  rows: 15
+})
+```
+
+### Selected Country JSON Inspector
+
+```{ojs}
+//| echo: false
+html`<div>
+  \${selectedRow
+    ? html`<p>Viewing: <strong>${selectedRow.official_name_en}</strong> (<code>data/enriched/${selectedRow.rel_path}</code>)</p>`
+    : html`<p><em>Click any row in the table above to inspect its full enriched JSON record.</em></p>`}
+</div>`
+
+selectedJson = {
+  if (!selectedRow || !selectedRow.rel_path) return null;
+  const resp = await fetch(`data/enriched/\${selectedRow.rel_path}`);
+  if (!resp.ok) return { note: "Enriched JSON not generated yet for this entity.", path: selectedRow.rel_path };
+  return await resp.json();
+}
+
+// Render interactive collapsible JSON tree
+selectedJson ? Inputs.textarea({
+  value: JSON.stringify(selectedJson, null, 2),
+  rows: 22,
+  disabled: true
+}) : ""
+```
+
+## Minimal _quarto.yml & GitHub Actions Deployment
+
+_quarto.yml
+
+```
+project:
+  type: website
+  resources:
+    - "data/enriched/**"
+    - "data/external/*.csv"
+    - "data/review/*.csv"
+
+website:
+  title: "Middle Power Factbook"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Data Explorer
+    right:
+      - icon: github
+        href: https://github.com<your-username>/factbook.json
+
+format:
+  html:
+    toc: false
+```
